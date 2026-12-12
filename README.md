@@ -49,8 +49,9 @@ Soy un desarrollador apasionado por la creación de soluciones tecnológicas efi
 
 ### <h2>⚙️ Github stats:</h2> 
 
- ![Apoorv's github stats](https://github-readme-stats.vercel.app/api?username=apoorvtyagi&show_icons=true&title_color=ffc857&icon_color=8ac926&text_color=daf7dc&bg_color=151515&hide=["stars"])
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=apoorvtyagi&layout=compact&text_color=daf7dc&bg_color=151515)](https://github.com/anuraghazra/github-readme-stats)
+![IvanClar1a's GitHub stats](https://github-readme-stats.vercel.app/api?username=IvanClar1a&show_icons=true&theme=gruvbox)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=IvanClar1a&layout=compact&theme=gruvbox)
 
 ### 🤝🏻 &nbsp;Connect with Me
 
