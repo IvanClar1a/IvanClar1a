@@ -53,6 +53,20 @@ Soy un desarrollador apasionado por la creación de soluciones tecnológicas efi
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=IvanClar1a&layout=compact&theme=gruvbox)
 
+### My Projects ✨:
+  
+<a href="[https://github.com/Davekibh/Background-generator](https://github.com/IvanClar1a/UTN-TP2-PROGRAMACION-IV.git)">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Davekibh&repo=Background-generator&theme=tokyonight" />
+</a>
+
+<a href="https://github.com/IvanClar1a/programacion4-react.git">
+ <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Davekibh&repo=robofriends&theme=tokyonight" />
+</a>
+
+<a href="[https://github.com/Davekibh/Picture-Sharing-app](https://github.com/IvanClar1a/Gym.git)">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Davekibh&repo=Picture-Sharing-app&theme=tokyonight" />
+</a>
+
 ### 🤝🏻 &nbsp;Connect with Me
 
 <p align="center">
