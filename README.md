@@ -54,17 +54,17 @@ Soy un desarrollador apasionado por la creación de soluciones tecnológicas efi
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=IvanClar1a&layout=compact&theme=gruvbox)
 
 ### My Projects ✨:
-  
-<a href="https://github.com/IvanClar1a/UTN-TP2-PROGRAMACION-IV.git">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Davekibh&repo=ProyectoProgramionIV&theme=tokyonight" />
+
+<a href="https://github.com/IvanClar1a/Gym">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=IvanClar1a&repo=Gym&theme=tokyonight" />
 </a>
 
-<a href="https://github.com/IvanClar1a/programacion4-react.git">
- <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Davekibh&repo=ProyectoProgramacionIV&theme=tokyonight" />
+<a href="https://github.com/IvanClar1a/programacion4-react">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=IvanClar1a&repo=programacion4-react&theme=tokyonight" />
 </a>
 
-<a href="https://github.com/Davekibh/Picture-Sharing-app](https://github.com/IvanClar1a/Gym.git">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Davekibh&repo=GYM&theme=tokyonight" />
+<a href="https://github.com/IvanClar1a/UTN-TP2-PROGRAMACION-IV">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=IvanClar1a&repo=UTN-TP2-PROGRAMACION-IV&theme=tokyonight" />
 </a>
 
 ### 🤝🏻 &nbsp;Connect with Me
